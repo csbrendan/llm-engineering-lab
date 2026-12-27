@@ -10,5 +10,6 @@
 - [ ] 08 — Distributed training
 - [ ] 09 — Batched inference and performance
 - [ ] 10 — Model evaluation and error analysis
+- [ ] 11 — Mixture-of-Experts (MoE) from scratch
 
 Record completed experiments, measured results, and interview practice notes in each folder.
