@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+data/
+runs/
