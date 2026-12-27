@@ -18,6 +18,7 @@ This repository is a work in progress. The initial scaffold includes exercise sp
 | 08 | [Distributed training](08_distributed_training/README.md) | Not started |
 | 09 | [Batched inference and performance](09_inference_engine/README.md) | Not started |
 | 10 | [Model evaluation and error analysis](10_evaluation/README.md) | Not started |
+| 11 | [Mixture-of-Experts (MoE) from scratch](11_moe/README.md) | Not started |
 
 ## Setup
 
