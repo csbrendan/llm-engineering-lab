@@ -4,13 +4,16 @@ First-principles exercises in language-model training, post-training, inference,
 
 This repository is a work in progress. The initial scaffold includes exercise specifications, TODO implementations, acceptance tests, and notebooks. Results are published only after experiments have actually been run.
 
-## Exercises
+## Exercises — recommended learning order
 
-| # | Exercise | Status |
+Follow the rows from top to bottom. Exercise IDs are stable; MoE (11) is intentionally placed immediately after the decoder-only transformer (03).
+
+| Exercise ID | Exercise | Status |
 |---|---|---|
 | 01 | [Neural-network training loop](01_training_loop/README.md) | Not started |
 | 02 | [Multi-head attention](02_multi_head_attention/README.md) | Not started |
 | 03 | [Small decoder-only transformer](03_transformer/README.md) | Not started |
+| 11 | [Mixture-of-Experts (MoE) from scratch](11_moe/README.md) | Not started |
 | 04 | [Autoregressive decoding](04_autoregressive_decoding/README.md) | Not started |
 | 05 | [LoRA from scratch](05_lora/README.md) | Not started |
 | 06 | [Simplified GRPO objective](06_grpo/README.md) | Not started |
@@ -18,7 +21,6 @@ This repository is a work in progress. The initial scaffold includes exercise sp
 | 08 | [Distributed training](08_distributed_training/README.md) | Not started |
 | 09 | [Batched inference and performance](09_inference_engine/README.md) | Not started |
 | 10 | [Model evaluation and error analysis](10_evaluation/README.md) | Not started |
-| 11 | [Mixture-of-Experts (MoE) from scratch](11_moe/README.md) | Not started |
 
 ## Setup
 
