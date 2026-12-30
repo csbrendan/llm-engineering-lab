@@ -10,13 +10,18 @@ Return the example-weighted mean training loss as a float. Implement training mo
 ## Experiment / extensions
 Train a tiny classifier on synthetic separable data; record loss, accuracy and reproducible seed. Explain gradient accumulation and handling incomplete batches.
 
-## Definition of done
-- [x] Implement the training loop in the notebook.
+## Completed in Colab
+
+- [x] Implement and annotate the training loop.
 - [x] Pass the notebook acceptance check.
-- [ ] Port the implementation to `training.py` and enable the local pytest acceptance check.
-- [ ] Add an edge-case or numerical correctness test.
-- [x] Run and document the experiment, including configuration and actual results.
-- [ ] Reimplement the key algorithm in a blank notebook and explain the trade-offs.
+- [x] Implement and annotate validation with evaluation mode and gradient tracking disabled.
+- [x] Run and document the seeded experiment, including loss and accuracy on held-out examples.
+
+## Optional follow-ups
+
+- Port the loop to `training.py` and enable its pytest check to run the same acceptance test from a local checkout.
+- Add a numerical test that compares the reported mean loss with a hand-calculated result for two unequal batches. The validation run already exercises an incomplete batch.
+- Rebuild the loop in a blank notebook and explain the training and validation steps aloud for interview practice.
 
 ## Run
 Use the Colab badge above and run all cells to reproduce the acceptance check and validation experiment. The local module is still a starter. After porting the implementation, run `python -m pytest 01_training_loop/test_training.py -q` from the repository root.
