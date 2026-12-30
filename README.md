@@ -10,7 +10,7 @@ Follow the rows from top to bottom. Exercise IDs are stable; MoE (11) is intenti
 
 | Exercise ID | Exercise | Status |
 |---|---|---|
-| 01 | [Neural-network training loop](01_training_loop/README.md) | done |
+| 01 | [Neural-network training loop](01_training_loop/README.md) · [Notebook](01_training_loop/neural_network_training_loop.ipynb) | Completed in Colab |
 | 02 | [Multi-head attention](02_multi_head_attention/README.md) | Not started |
 | 03 | [Small decoder-only transformer](03_transformer/README.md) | Not started |
 | 11 | [Mixture-of-Experts (MoE) from scratch](11_moe/README.md) | Not started |
