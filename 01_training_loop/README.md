@@ -1,6 +1,6 @@
 # 01 — Neural-network training loop
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/csbrendan/llm-engineering-lab/blob/main/01_training_loop/exercise.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/csbrendan/llm-engineering-lab/blob/main/01_training_loop/neural_network_training_loop.ipynb)
 
 **Status: not implemented.** Starter scaffold; no results are claimed.
 
@@ -24,7 +24,7 @@ From the repository root:
 python -m pytest 01_training_loop/test_training.py -q
 ```
 
-Use `exercise.ipynb` for a standalone Colab coding session. Copy your completed implementation into `training.py`, then run the tests.
+Use `neural_network_training_loop.ipynb` for a standalone Colab coding session. Copy your completed implementation into `training.py`, then run the tests.
 
 ## Results
 Not run. Record date, hardware, seed, versions, metrics, and limitations here.
