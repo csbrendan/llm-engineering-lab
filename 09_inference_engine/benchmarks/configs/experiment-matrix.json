@@ -1,0 +1,12 @@
+{
+  "status": "planned_not_measured",
+  "engines": ["vllm", "sglang"],
+  "model": "SELECT_SAME_SUPPORTED_MODEL_REVISION",
+  "concurrency": [1, 2, 4, 8, 16],
+  "prompt_words": [128, 512, 2048],
+  "max_output_tokens": [128],
+  "requests_per_run": 100,
+  "warmup_requests": 8,
+  "repetitions": 3,
+  "seeds": [42, 43, 44]
+}

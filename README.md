@@ -1,6 +1,6 @@
 # LLM Engineering Lab
 
-First-principles exercises in language-model training, post-training, inference, and evaluation using Python and PyTorch.
+A personal practice lab for learning language-model training, post-training, inference, and evaluation through small, hands-on exercises in Python and PyTorch.
 
 This repository is a work in progress. The initial scaffold includes exercise specifications, TODO implementations, acceptance tests, and notebooks. Results are published only after experiments have actually been run.
 
@@ -21,6 +21,8 @@ Follow the rows from top to bottom. Exercise IDs are stable; MoE (11) is intenti
 | 08 | [Distributed training](08_distributed_training/README.md) | Not started |
 | 09 | [Batched inference and performance](09_inference_engine/README.md) | Not started |
 | 10 | [Model evaluation and error analysis](10_evaluation/README.md) | Not started |
+
+[Exercise 09](09_inference_engine/README.md) includes a follow-on [serving benchmark](09_inference_engine/benchmarks/README.md) for vLLM and SGLang.
 
 ## Setup
 
