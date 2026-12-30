@@ -1,6 +1,6 @@
 # LLM Engineering Lab
 
-A personal practice lab for learning language-model training, post-training, inference, and evaluation through small, hands-on exercises in Python and PyTorch.
+A personal practice lab for avoiding cAtAsTrOpHiC FoRgEtTiNg! of all my ML education over the years, and learning new methods too: language-model training, post-training, inference, and evaluation through small, hands-on exercises in Python and PyTorch.
 
 This repository is a work in progress. The initial scaffold includes exercise specifications, TODO implementations, acceptance tests, and notebooks. Results are published only after experiments have actually been run.
 
