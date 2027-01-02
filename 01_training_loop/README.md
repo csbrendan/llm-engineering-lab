@@ -4,6 +4,12 @@
 
 **Status: completed in Colab.** The [notebook](neural_network_training_loop.ipynb) includes the training loop, a passing acceptance check, and a held-out validation run.
 
+## Advanced exercise: custom MLP
+
+**Status: starter.** [Advanced training-loop notebook](advanced_training_loop.ipynb) — define the hidden/output layers, ReLU, dropout and forward pass; then run the provided training and validation checks in one code cell.
+
+[![Open advanced exercise in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/csbrendan/llm-engineering-lab/blob/main/01_training_loop/advanced_training_loop.ipynb)
+
 ## Exercise
 Return the example-weighted mean training loss as a float. Implement training mode, forward pass, loss, backpropagation, optimizer update and zeroing gradients. Add a validation loop using eval mode and no_grad.
 
